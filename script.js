@@ -414,23 +414,7 @@ const dresses = [
       "assets/Eleanor/Eleanor.WEBP",
     ],
   },
-  {
-    id: 553,
-    name: "Elena",
-    category: "Cocktail ",
-    color: "White",
-    sizes: "L - XL",
-    price: "650 /3 Days rental",
-    tag: "New",
-    description: "",
-    images: [
-      "assets/Elena/Elena2.jpeg",
-      "assets/Elena/Elena3.jpeg",
-      "assets/Elena/Elena4.jpeg",
-      "assets/Elena/Elena5.jpeg",
-      "assets/Elena/Elena6.jpeg",
-    ],
-  },
+  
   
   {
     id: 79,
@@ -650,7 +634,7 @@ const dresses = [
     ]
   },
   {
-    id: 81,
+    id: 82,
     name: "Glorie Maroon>",
     category: "Long Dress",
     color: "Maroon",
@@ -1413,20 +1397,7 @@ const dresses = [
     ]
   },
 
-  {
-    id: 599,
-    name: "Raven Black",
-    category: "Long Dress",
-    color: "Black",
-    sizes: "M- Semi Large",
-    price: "600/3 Days rental",
-    tag: "New",
-    description: "",
-    images: [
-      "assets/Raven Black/Raven Black.JPG",
-     
-    ]
-  },
+  
   {
     id: 600,
     name: "Raven Pink",
