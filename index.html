@@ -152,6 +152,79 @@
       </div>
     </section>
 
+
+<!-- Rental Guide Trigger -->
+<section class="rental-guide-trigger">
+  <p class="eyebrow">BEFORE YOU RENT</p>
+  <h2>Know the <em>Rental Guidelines</em></h2>
+  <p>Take a moment to review our rental rules and rental period.</p>
+
+  <button class="button button-primary" id="openRentalGuide">
+    View Rental Guide
+  </button>
+</section>
+
+<!-- Rental Guide Modal -->
+<div class="rental-guide-modal" id="rentalGuideModal" aria-hidden="true">
+
+  <div class="rental-guide-backdrop" id="closeRentalGuideBackdrop"></div>
+
+  <div class="rental-guide-modal-card" role="dialog"
+       aria-modal="true" aria-label="Rental Guide">
+
+    <button class="rental-guide-close" id="closeRentalGuide"
+            type="button" aria-label="Close">×</button>
+
+    <!-- Rental Guide Slider -->
+    <div class="rental-guide-slider">
+
+      <button class="guide-arrow guide-prev" id="guidePrev" type="button">
+        &#10094;
+      </button>
+
+      <div class="rental-guide-slides" id="rentalGuideSlides">
+
+        <img src="assets/rental-guide/guide-02.PNG"
+             class="rental-guide-slide active" alt="Rental Guide 1">
+
+        <img src="assets/rental-guide/guide-03.PNG"
+             class="rental-guide-slide" alt="Rental Guide 2">
+
+        <img src="assets/rental-guide/guide-04.PNG"
+             class="rental-guide-slide" alt="Rental Guide 3">
+
+        <img src="assets/rental-guide/guide-05.PNG"
+             class="rental-guide-slide" alt="Rental Guide 4">
+
+        <img src="assets/rental-guide/guide-06.PNG"
+             class="rental-guide-slide" alt="Rental Guide 5">
+
+        <img src="assets/rental-guide/guide-07.JPG"
+             class="rental-guide-slide" alt="Rental Guide 6">
+
+      </div>
+
+      <button class="guide-arrow guide-next" id="guideNext" type="button">
+        &#10095;
+      </button>
+
+      <!-- Navigation Dots -->
+      <div class="guide-dots" id="guideDots">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+
     <section class="contact-section" id="contact">
       <div>
         <p class="eyebrow">READY FOR YOUR NEXT EVENT?</p>
@@ -162,6 +235,10 @@
       <a class="button button-primary"   href="https://www.facebook.com/profile.php?id=61589916311144">Contact Thea Lumiere</a>
     </section>
   </main>
+
+
+
+
 
   <footer class="site-footer">
     <div class="footer-brand">
@@ -176,6 +253,7 @@
     </div>
     <p class="copyright">© <span id="year"></span> Thea Lumiere. All rights reserved.</p>
   </footer>
+
 
   <!-- Dress details modal -->
   <div class="modal" id="dressModal" aria-hidden="true">
@@ -214,6 +292,9 @@
       </div>
     </div>
   </div>
+<p class="modal-note">
+  Availability and final rental rates are confirmed upon inquiry.
+</p>
 
   <script src="script.js"></script>
 </body>

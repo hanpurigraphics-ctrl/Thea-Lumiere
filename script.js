@@ -1497,7 +1497,7 @@ const dresses = [
     images: [
       "assets/Ruby Red/Ruby Red.JPG",
       "assets/Ruby Red/Ruby Red2.webp",
-      "assets/Ruby Black/Ruby Red3.webp",
+      "assets/Ruby Red/Ruby Red3.webp",
     ]
   },
   {
@@ -2065,3 +2065,91 @@ heroDots.forEach((dot, index) => {
 setInterval(() => {
   showHeroSlide(currentHeroSlide + 1);
 }, 2500);
+
+/* Rental Guide Modal & Slider */
+
+const rentalGuideModal = document.getElementById("rentalGuideModal");
+const openRentalGuide = document.getElementById("openRentalGuide");
+const closeRentalGuide = document.getElementById("closeRentalGuide");
+const closeRentalGuideBackdrop = document.getElementById("closeRentalGuideBackdrop");
+
+const guideSlides = document.querySelectorAll(".rental-guide-slide");
+const guideDots = document.querySelectorAll("#guideDots span");
+
+const guidePrev = document.getElementById("guidePrev");
+const guideNext = document.getElementById("guideNext");
+const guideSlider = document.querySelector(".rental-guide-slides");
+
+let currentGuideSlide = 0;
+let guideTouchStartX = 0;
+
+function showGuideSlide(index) {
+  currentGuideSlide = (index + guideSlides.length) % guideSlides.length;
+
+  guideSlides.forEach((slide, i) => {
+    slide.classList.toggle("active", i === currentGuideSlide);
+  });
+
+  guideDots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === currentGuideSlide);
+  });
+}
+
+guideNext.addEventListener("click", () => {
+  showGuideSlide(currentGuideSlide + 1);
+});
+
+guidePrev.addEventListener("click", () => {
+  showGuideSlide(currentGuideSlide - 1);
+});
+
+guideDots.forEach((dot, index) => {
+  dot.addEventListener("click", () => {
+    showGuideSlide(index);
+  });
+});
+
+// Mobile Swipe
+guideSlider.addEventListener("touchstart", event => {
+  guideTouchStartX = event.changedTouches[0].clientX;
+}, { passive: true });
+
+guideSlider.addEventListener("touchend", event => {
+  const touchEndX = event.changedTouches[0].clientX;
+  const distance = touchEndX - guideTouchStartX;
+
+  if (distance < -50) {
+    showGuideSlide(currentGuideSlide + 1);
+  } else if (distance > 50) {
+    showGuideSlide(currentGuideSlide - 1);
+  }
+}, { passive: true });
+
+// Open Modal
+function showRentalGuide() {
+  rentalGuideModal.classList.add("open");
+  rentalGuideModal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("modal-open");
+  showGuideSlide(0);
+}
+
+// Close Modal
+function hideRentalGuide() {
+  rentalGuideModal.classList.remove("open");
+  rentalGuideModal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("modal-open");
+}
+
+openRentalGuide.addEventListener("click", showRentalGuide);
+closeRentalGuide.addEventListener("click", hideRentalGuide);
+closeRentalGuideBackdrop.addEventListener("click", hideRentalGuide);
+
+// Escape Key
+document.addEventListener("keydown", event => {
+  if (
+    event.key === "Escape" &&
+    rentalGuideModal.classList.contains("open")
+  ) {
+    hideRentalGuide();
+  }
+});

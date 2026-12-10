@@ -1074,3 +1074,232 @@ button {
     margin-top: 3px;
   }
 }
+
+/* ==============================
+   RENTAL GUIDE TRIGGER
+============================== */
+
+.rental-guide-trigger {
+  padding: 65px 20px;
+  text-align: center;
+  background: #faf8f5;
+}
+
+.rental-guide-trigger h2 {
+  margin: 10px 0;
+}
+
+.rental-guide-trigger > p:not(.eyebrow) {
+  margin-bottom: 22px;
+  color: #777;
+}
+
+
+/* ==============================
+   RENTAL GUIDE MODAL
+============================== */
+
+.rental-guide-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.rental-guide-modal.open {
+  display: flex;
+}
+
+.rental-guide-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 20, 20, 0.75);
+  backdrop-filter: blur(4px);
+}
+
+.rental-guide-modal-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 750px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #faf8f5;
+  border-radius: 14px;
+}
+
+
+/* ==============================
+   CLOSE BUTTON
+============================== */
+
+.rental-guide-close {
+  position: sticky;
+  top: 0;
+  margin-left: auto;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #ead3d2;
+  color: #75494a;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 5;
+}
+
+
+/* ==============================
+   RENTAL GUIDE SLIDER
+============================== */
+
+.rental-guide-slider {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.rental-guide-slides {
+  width: 100%;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.rental-guide-slide {
+  display: none;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+  border-radius: 8px;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.rental-guide-slide.active {
+  display: block;
+}
+
+
+/* ==============================
+   SLIDER ARROWS
+============================== */
+
+.guide-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.92);
+  color: #75494a;
+
+  font-size: 20px;
+  cursor: pointer;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.guide-arrow:hover {
+  background: #ead3d2;
+}
+
+.guide-prev {
+  left: 10px;
+}
+
+.guide-next {
+  right: 10px;
+}
+
+
+/* ==============================
+   SLIDER INDICATOR DOTS
+============================== */
+
+.guide-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.guide-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ddc2c0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.guide-dots span.active {
+  background: #986466;
+  transform: scale(1.3);
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 600px) {
+
+  .rental-guide-trigger {
+    padding: 50px 20px;
+  }
+
+  .rental-guide-modal {
+    padding: 12px;
+  }
+
+  .rental-guide-modal-card {
+    padding: 15px;
+    max-height: 90vh;
+    border-radius: 12px;
+  }
+
+  .rental-guide-slider {
+    max-width: 100%;
+  }
+
+  .rental-guide-slide {
+    max-height: 72vh;
+  }
+
+  .guide-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+
+  .guide-prev {
+    left: 6px;
+  }
+
+  .guide-next {
+    right: 6px;
+  }
+
+}
