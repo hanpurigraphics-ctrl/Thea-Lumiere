@@ -463,6 +463,21 @@ const dresses = [
     ]
   },
   {
+    id: 349,
+    name: "Evelyn",
+    category: "Long Dress",
+    color: "",
+    sizes: "1XL",
+    price: "₱550 /3 Days rental",
+    tag: "New",
+    description: "",
+    images: [
+      "assets/Evelyn/ev_1.png",
+        "assets/Evelyn/ev_2.png",
+           "assets/Evelyn/ev_3.png",
+    ]
+  },
+  {
     id: 80,
     name: "Febie",
     category: "Long Dress",
@@ -1457,6 +1472,20 @@ const dresses = [
     ]
   },
   {
+    id: 229,
+    name: "Ruby Pink",
+    category: "Cocktail",
+    color: "Pink",
+    sizes: "XS - Small",
+    price: "600/3 Days rental",
+    tag: "New",
+    description: "",
+    images: [
+      "assets/Ruby Pink/Rby.jpg",
+  
+    ]
+  },
+  {
     id: 52,
     name: "Ruby Red",
     category: "Cocktail",
@@ -1679,6 +1708,34 @@ const dresses = [
       "assets/Vea Beige/Vea Beige4.WEBP",
     ]
   },
+ {
+    id: 213,
+    name: "Vera",
+    category: "Cocktail",
+    color: "",
+    sizes: "XS - Small",
+    price: "550/3 Days rental",
+    tag: "New",
+    description: "",
+    images: [
+      "assets/vera/Vera1.jpg", 
+      "assets/vera/Vera2.jpg", 
+    ]
+  },
+{
+    id: 233,
+    name: "Viviene",
+    category: "Long Dress",
+    color: "",
+    sizes: "XS - Small",
+    price: "400/3 Days rental",
+    tag: "New",
+    description: "",
+    images: [
+      "assets/Viviene/Viv.jpg"
+    ]
+  },
+
   {
     id: 103,
     name: "Victoria",
