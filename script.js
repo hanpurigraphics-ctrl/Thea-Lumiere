@@ -975,9 +975,9 @@ const dresses = [
     tag: "New",
     description: "",
     images: [
-      "assets/Leonida/Leonida2.jpeg",
-      "assets/Leonida/Leonida1.jpeg",
-      "assets/Leonida/Leonida3.jpeg"
+      "assets/Leonida/Leonida2.JPG",
+      "assets/Leonida/Leonida1.JPG",
+      "assets/Leonida/Leonida3.JPG"
     ]
   },
   {
