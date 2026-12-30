@@ -201,7 +201,7 @@ const dresses = [
     tag: "Evening",
     description: "",
     images: [
-      "assets/Celine/Celine01.PNG", "assets/Celine/celine02.JPG"]
+      "assets/Celine/Celine01.PNG", "assets/Celine/Celine02.JPG"]
   },
   {
     id: 111,
@@ -472,9 +472,9 @@ const dresses = [
     tag: "New",
     description: "",
     images: [
-      "assets/Evelyn/ev_1.png",
-        "assets/Evelyn/ev_2.png",
-           "assets/Evelyn/ev_3.png",
+      "assets/Evelyn/ev_1.PNG",
+        "assets/Evelyn/ev_2.PNG",
+           "assets/Evelyn/ev_3.PNG",
     ]
   },
   {
@@ -888,7 +888,7 @@ const dresses = [
     images: [
       "assets/Kaila Black/Kaila3.webp",
       "assets/Kaila black/Kaila2.webp",
-      "assets/Kaila Black/Kaila3.JPG",
+      "assets/Kaila Black/Kaila1.JPG",
     ]
   },
   {
@@ -975,9 +975,9 @@ const dresses = [
     tag: "New",
     description: "",
     images: [
-      "assets/Leonida/Leonida2.JPG",
-      "assets/Leonida/Leonida1.JPG",
-      "assets/Leonida/Leonida3.JPG"
+      "assets/Leonida/Leonida2.jpeg",
+      "assets/Leonida/Leonida1.jpeg",
+      "assets/Leonida/Leonida3.jpeg"
     ]
   },
   {
